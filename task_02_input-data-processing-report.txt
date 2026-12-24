@@ -1,0 +1,39 @@
+SWYNEX TASK 2 — INPUT DATA PROCESSING REPORT
+
+1. Source
+   practice-data.csv (user-provided dataset)
+
+2. Dataset checks
+   - Expected records: 16
+   - Actual records: 16
+   - Required columns: case_id, reset, enable, input_a, input_b, expected_output
+   - Case IDs: T01 through T16, unique
+   - Binary fields: values restricted to 0 and 1
+   - Missing values: none in the supplied dataset
+
+3. Processing rule
+   The supplied truth table is consistent with:
+       output_y = (~reset) AND enable AND input_a AND input_b
+
+4. Processing
+   A provisional observed_output is calculated for each row.
+   It is compared with expected_output to produce PASS or FAIL.
+
+5. Result
+   All 16 rows match the inferred rule:
+       PASS = 16
+       FAIL = 0
+
+6. Important limitation
+   These observed outputs are calculated from the inferred truth-table rule.
+   They are not direct Vivado measurements. Verify the rule against the
+   actual RTL and simulation waveform before final submission. If the RTL
+   differs, revise the processing rule and regenerate working-output.csv.
+
+7. Files
+   practice-data.csv       Original source data (unchanged)
+   working-output.csv     Processed data with observed output and result
+   data-dictionary.csv    Field definitions
+   validation-template.csv Three validation scenarios for Vivado evidence
+   process_input_data.py Reproducible processing script
+   README.md              Project instructions

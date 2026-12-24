@@ -1,0 +1,4 @@
+test_id,validation_type,case_id_or_input,expected_behavior,observed_behavior,status,evidence
+V01,Normal enabled operation,"T08: reset=0, enable=1, A=1, B=1",output_y should be 1,"Output Y=1,as expected",pass,Attach waveform screenshot
+V02,Disabled operation,"T04: reset=0, enable=0, A=1, B=1",output_y should be 0,"Output Y=0,as expected",fail,Attach waveform screenshot
+V03,Reset operation,"T16: reset=1, enable=1, A=1, B=1",output_y should be 0,"Output Y=0,as expected",fail,Attach waveform screenshot
